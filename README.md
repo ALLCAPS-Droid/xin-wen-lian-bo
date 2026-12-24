@@ -132,6 +132,7 @@ https://raw.githubusercontent.com/你的用户名/你的仓库名/master/feed.xm
 ## 文字稿目录: 
 
 <!-- INSERT -->
+- [20261224](./news/20261224.md)
 - [20261223](./news/20261223.md)
 - [20261222](./news/20261222.md)
 - [20261221](./news/20261221.md)
